@@ -1,8 +1,8 @@
 Submission Header: Problem 5 - Autonomous Portfolio Management System
 Candidate Name: Vibhav Pandey
-Institution & Roll Identifier: Vellore Institute of Technology (VIT Bhopal) | [Insert Roll Number]
+Institution & Roll Identifier: Vellore Institute of Technology (VIT Bhopal) | 23BCE11095
 GitHub Repository Link: https://github.com/xVibhavPandey/[Insert Repo Name]
-Target Commit Hash: [Insert Frozen Git Commit SHA]
+Target Commit Hash: de7b950214cf0690cbed85de1c7e626f6977d5b5
 
 ## 1. Problem Definition
 Managing 50 distinct client accounts across a 504-day (two-year) horizon requires balancing return and fixed-income carry against individual client risk mandates, credit-rating floors, issuer exposure limits, duration bounds, and minimum cash reserves. Unconstrained agent decisions risk unsuitable trades or covenant breaches under shifting market regimes; the system must enforce zero compliance breaches while keeping a complete audit trail.
